@@ -1,0 +1,160 @@
+{
+  "book_id": "digital-native-mythopoeic-generational-conflict",
+  "title": "The Station That Eats Sound",
+  "tagline": "In a world of curated silence, one digital native descends into the analog underworld to find a story that cannot be tagged.",
+  "target_words": 70000,
+  "actual_words": 64914,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Tyranny of Curation",
+    "Analog Ghosts in a Digital World",
+    "Generational Conflict as Creative Warfare",
+    "Mythmaking in the Ruins of Infrastructure"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Silence",
+      "words": 2700
+    },
+    {
+      "ch": 2,
+      "title": "The Hum",
+      "words": 2700
+    },
+    {
+      "ch": 3,
+      "title": "The Threshold",
+      "words": 2700
+    },
+    {
+      "ch": 4,
+      "title": "The Fabricator's Yard",
+      "words": 2700
+    },
+    {
+      "ch": 5,
+      "title": "Pressure-of-the-Dark Vision",
+      "words": 2700
+    },
+    {
+      "ch": 6,
+      "title": "Descent",
+      "words": 2700
+    },
+    {
+      "ch": 7,
+      "title": "Substrate Collapse",
+      "words": 2700
+    },
+    {
+      "ch": 8,
+      "title": "The Monument of Neglect",
+      "words": 2700
+    },
+    {
+      "ch": 9,
+      "title": "Data-Rot",
+      "words": 2700
+    },
+    {
+      "ch": 10,
+      "title": "Ghost Protocol",
+      "words": 2700
+    },
+    {
+      "ch": 11,
+      "title": "The First Whisper",
+      "words": 2700
+    },
+    {
+      "ch": 12,
+      "title": "Resonance Session",
+      "words": 2700
+    },
+    {
+      "ch": 13,
+      "title": "Kaito's Frequency",
+      "words": 2700
+    },
+    {
+      "ch": 14,
+      "title": "The Flare's Echo",
+      "words": 2700
+    },
+    {
+      "ch": 15,
+      "title": "Analog Abscess",
+      "words": 2700
+    },
+    {
+      "ch": 16,
+      "title": "Mythos Unspooled",
+      "words": 2700
+    },
+    {
+      "ch": 17,
+      "title": "The Teeth of the Story",
+      "words": 2700
+    },
+    {
+      "ch": 18,
+      "title": "Friction",
+      "words": 2700
+    },
+    {
+      "ch": 19,
+      "title": "Corpse-Kicking",
+      "words": 2700
+    },
+    {
+      "ch": 20,
+      "title": "The Blank Spot",
+      "words": 2700
+    },
+    {
+      "ch": 21,
+      "title": "What the Rot Grew Over",
+      "words": 2700
+    },
+    {
+      "ch": 22,
+      "title": "The Vibe-Vampire's Toll",
+      "words": 2700
+    },
+    {
+      "ch": 23,
+      "title": "Accreted Truth",
+      "words": 2700
+    },
+    {
+      "ch": 24,
+      "title": "A Story That Refuses",
+      "words": 2714
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character from the 'Legacy' generation tries to explain the emotional utility of their bio-modifications to a skeptical digital native.",
+      "Create a myth or piece of folklore that has grown around a piece of dead, pre-Flare technology in your own city.",
+      "Draft a log entry from a 'fabricator' like Sol, describing the process and philosophy of making illegal tech from salvaged parts.",
+      "Imagine a 'resonance session' with Kaito. What does he mine from a creative psyche, and what does he leave behind?"
+    ],
+    "technical": [
+      "Design a speculative interface for 'pressure-of-the-dark vision'—how would it represent data where there is no light?",
+      "Propose a system for 'accreting' a collaborative story in a digital dead zone, where normal networks fail. How would it store and transmit narrative?"
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "William Gibson",
+      "Ursula K. Le Guin",
+      "M. John Harrison",
+      "Patricia Lockwood"
+    ]
+  },
+  "cover_prompt": "A young woman, a digital archivist with luminous data-streams woven into her clothing, desperately clutches a bulky, crackling analog tape recorder as she descends a rusted maintenance ladder into the bowels of a forgotten subway station, her face a mix of terror and awe as she reaches toward a swirling vortex of distorted radio waves and ghostly analog static that manifests like a spectral beast from the station's ancient speakers. The scene is set in the cavernous, decaying interior of a mid-century subway station, where shattered mosaic tiles mix with vibrant, invasive digital graffiti, and thick cables hang like vines next to shimmering holographic warnings, creating a temple of dead infrastructure. In the atmospheric style of James Jean, with the intricate detail of Moebius and the haunting, cinematic realism of Greg Rutkowski. Dramatic book cover framing, centered composition with a dynamic low-angle shot looking up at the vortex from the protagonist's perspective, emphasizing the scale of the analog haunting. Volumetric cinematic lighting cuts through the dust-filled air, with a stark contrast between the cold, clinical blues of the digital world and the warm, corrupted ambers and static-whites of the analog ghost, all punctuated by the deep shadows of the underground. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
